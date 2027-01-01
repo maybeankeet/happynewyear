@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Universe for You ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="stars" id="stars"></div>
+    <div class="hearts" id="hearts"></div>
+
+    <nav>
+        <div class="logo">✦ A Little Universe</div>
+        <button id="musicBtn" onclick="toggleMusic()">♫ Music OFF</button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="glow"></div>
+
+        <p class="small-title">✧ A NEW CHAPTER BEGINS SAMRINA ✧</p>
+
+        <h1>Happy New Year Samrina<br>
+            <span>2027</span>
+        </h1>
+
+        <p class="hero-text">
+            Some moments deserve more than words.
+            Some feelings deserve their own universe.
+             
+        </p>
+
+        <button class="main-btn" onclick="scrollToSection('letter')">
+            Enter Your Little Universe ✨
+        </button>
+
+        <div class="scroll">SCROLL TO DISCOVER ↓</div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro">
+        <p class="tag">A BRAND NEW BEGINNING</p>
+
+        <h2>Dear <span>You,</span></h2>
+
+        <p class="intro-text">
+            Before the world gets busy with another year,
+            before another thousand moments pass by,
+            there is something I want you to know...
+        </p>
+
+        <div class="sparkle">✦ ✧ ✦</div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter-section" id="letter">
+
+        <div class="letter-card">
+            <div class="letter-icon">💌</div>
+
+            <p class="tag">A LITTLE SOMETHING FROM THE HEART</p>
+
+            <h2>Words Just For You</h2>
+
+            <div class="line"></div>
+
+            <p id="typedText" class="letter-text"></p>
+
+            <button class="main-btn" onclick="startTyping()">
+                Read It Again ♡
+            </button>
+        </div>
+
+    </section>
+
+    <!-- WISHES -->
+    <section class="wishes">
+
+        <p class="tag">365 NEW POSSIBILITIES</p>
+
+        <h2>My Wishes For <span>You</span></h2>
+
+        <div class="wish-grid">
+
+            <div class="wish-card">
+                <div>🌷</div>
+                <h3>More Happiness</h3>
+                <p>May your smile become a familiar part of every day.</p>
+            </div>
+
+            <div class="wish-card">
+                <div>🌙</div>
+                <h3>Peace Within</h3>
+                <p>May your heart find peace even on the busiest days.</p>
+            </div>
+
+            <div class="wish-card">
+                <div>✨</div>
+                <h3>Beautiful Dreams</h3>
+                <p>May the dreams you keep quietly become your reality.</p>
+            </div>
+
+            <div class="wish-card">
+                <div>🦋</div>
+                <h3>New Beginnings</h3>
+                <p>May every ending lead you somewhere wonderful.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ENVELOPE -->
+    <section class="surprise">
+
+        <p class="tag">THERE IS SOMETHING MORE...</p>
+
+        <h2>A Little <span>Surprise</span></h2>
+
+        <p class="surprise-text">
+            There is a little message waiting inside.
+            Open it whenever you're ready.
+        </p>
+
+        <div class="envelope" onclick="openEnvelope()">
+            <div class="envelope-back"></div>
+            <div class="envelope-paper">♡</div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">💗</div>
+        </div>
+
+        <p class="click-text">TAP THE ENVELOPE TO OPEN</p>
+
+        <div id="secretMessage" class="secret-message">
+            <h2>One Little Reminder...</h2>
+
+            <p>
+                Never forget how much beauty you carry
+                within yourself.
+
+                Even on days when you doubt yourself,
+                even when everything feels uncertain,
+                even when the world seems a little too loud...
+
+                You are still becoming someone wonderful.
+
+                Please don't rush your journey.
+                Don't compare your chapter to anyone else's.
+                Keep dreaming, keep growing, and keep shining.
+
+                The world has so many beautiful things
+                waiting for you.
+
+                And I hope 2027 gives you more reasons
+                to smile than you could ever count. ♡
+            </p>
+        </div>
+
+    </section>
+
+    <!-- FINAL -->
+    <section class="final-section">
+
+        <div class="final-glow"></div>
+
+        <p class="tag">A WISH THAT COMES FROM THE HEART</p>
+
+        <h1>
+            May 2027 Be<br>
+            <span>Kind To You.</span>
+        </h1>
+
+        <p class="final-text">
+            More laughter. More magic. More unforgettable moments.
+            More reasons to believe that beautiful things are coming.
+        </p>
+
+        <button class="main-btn" onclick="celebrate()">
+            One Last Little Surprise ✨
+        </button>
+
+        <div id="finalMessage"></div>
+
+        <footer>
+            <div class="footer-heart">♡</div>
+            Made with a little extra love and countless wishes.
+            <p>01 · 01 · 2027</p>
+        </footer>
+
+    </section>
+
+    <audio id="music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
